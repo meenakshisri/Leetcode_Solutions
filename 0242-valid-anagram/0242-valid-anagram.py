@@ -1,16 +1,20 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
 
-        if len(s) != len(t):
+        if len(s)!= len(t):
             return False
+        
+        freq = [0] * 26
 
-        count = [0] * 26
-        for ch1, ch2 in zip(s, t):
-            count[ord(ch1)-ord('a')] += 1
-            count[ord(ch2)-ord('a')] -= 1
+        for sc, tc in zip(s, t):
 
-        for num in count:
-            if num != 0:
+            freq[ord(sc)-ord('a')] += 1
+            freq[ord(tc)-ord('a')] -= 1
+
+        for f in freq:
+            if f!=0:
                 return False
+        
         return True
+
         
