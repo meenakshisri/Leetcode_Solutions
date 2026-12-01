@@ -1,14 +1,13 @@
 class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+    def containsDuplicate(self, nums: list[int]) -> bool:
 
-        hSet = set()
+        vis = set()
 
         for n in nums:
-            if n in hSet:
+            if n in vis:
                 return True
-            hSet.add(n)
-
+            vis.add(n)
+        
         return False
-
 
         
