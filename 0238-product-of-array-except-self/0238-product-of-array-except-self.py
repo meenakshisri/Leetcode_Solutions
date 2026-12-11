@@ -1,8 +1,9 @@
 class Solution:
     def productExceptSelf(self, nums: list[int]) -> list[int]:
 
-        #Approach 1: space complexity- O(n)
         n = len(nums)
+        '''
+        #Approach 1: space complexity- O(n)
         prefix = [1] * n
         postfix = [1] * n
 
@@ -19,4 +20,19 @@ class Solution:
             res[i] = prefix[i] * postfix[i]
 
         return res
+        '''
+
+        #Approach 2: Using only output Array-->Space complexity O(1)
+        res = [1] * n
+        prefix = 1
+        for i in range(n):
+            res[i] = prefix
+            prefix *= nums[i]
         
+        suffix = 1
+        for i in range(n-1, -1, -1):
+            res[i] *= suffix
+            suffix *= nums[i]
+
+        return res
+
