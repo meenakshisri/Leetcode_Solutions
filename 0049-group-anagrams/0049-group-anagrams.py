@@ -1,10 +1,21 @@
-class Solution:
-    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
+from collections import defaultdict
 
-        groups = defaultdict(list)
+class Solution:
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
+
+        #hashmap:[key:List]
+        map = defaultdict(list)
 
         for s in strs:
-            key = tuple(sorted(s))
-            groups[key].append(s)
 
-        return list(groups.values()) #return as a list
+            freq = [0] * 26
+
+            for ch in s:
+                freq[ord(ch)-ord('a')] += 1
+            
+            key = tuple(freq)
+
+            map[key].append(s)
+
+        return list(map.values())
+        
