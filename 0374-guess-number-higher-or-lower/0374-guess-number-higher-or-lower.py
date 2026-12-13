@@ -7,19 +7,20 @@
 
 class Solution:
     def guessNumber(self, n: int) -> int:
-        l = 0
-        r = n
+
+        l, r = 1, n
 
         while l<=r:
-            mid = (l+r)//2
-
-            ch = guess(mid)
-            if ch == 0:
+            mid = l+((r-l)//2)
+            res = guess(mid)
+            if res == 0:
                 return mid
-            elif ch == 1:
-                l = mid+1
-            else:
+            elif res == 1:
+                l = mid+1 
+            elif res == -1:
                 r = mid-1
-        return -1
+
+        return l
+
 
         
