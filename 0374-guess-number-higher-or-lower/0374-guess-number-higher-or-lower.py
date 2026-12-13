@@ -20,7 +20,7 @@ class Solution:
             elif res == -1:
                 r = mid-1
 
-        return l
+        return
 
 
         
