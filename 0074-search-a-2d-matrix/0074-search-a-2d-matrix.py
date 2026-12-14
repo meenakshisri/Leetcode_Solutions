@@ -1,38 +1,30 @@
 class Solution:
-    def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:
-
-        if not matrix or not matrix[0]:
-            return False
-
+    def searchMatrix(self, matrix: list[list[int]], target: int) -> bool:
         rows = len(matrix)
         cols = len(matrix[0])
 
         l = 0
-        r = rows*cols - 1
+        r = rows * cols - 1 #imp
 
-        while l<=r :
-            mid = (l+r)//2
+        while l<=r:
+            mid = l+((r-l)//2)
 
-            newRow = mid//cols
-            newCol = mid%cols
+            nrow = mid // cols  #imp
+            ncol = mid % cols  #imp
 
-            number = matrix[newRow][newCol]
+            num = matrix[nrow][ncol] #imp
 
-            if target == number:
+            if num == target:
                 return True
-            elif target<number:
+            elif num > target:
                 r = mid-1
             else:
                 l = mid+1
-
         return False
-            
-
-
-
-        
-
-
-
-
+        '''
+        Approach:
+        1. Find mid num
+        2. compare with target
+        3. compute new mid
+        '''
         
