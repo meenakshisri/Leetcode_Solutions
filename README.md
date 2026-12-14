@@ -341,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/meenakshisri/Leetcode_Solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/meenakshisri/Leetcode_Solutions/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/meenakshisri/Leetcode_Solutions/tree/master/0338-counting-bits) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/meenakshisri/Leetcode_Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
