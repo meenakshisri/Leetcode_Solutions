@@ -1,5 +1,11 @@
 class Solution:
     def searchMatrix(self, matrix: list[list[int]], target: int) -> bool:
+        '''
+        Approach:
+        1. Find mid num
+        2. compare with target
+        3. compute new mid
+        '''
         rows = len(matrix)
         cols = len(matrix[0])
 
@@ -21,10 +27,5 @@ class Solution:
             else:
                 l = mid+1
         return False
-        '''
-        Approach:
-        1. Find mid num
-        2. compare with target
-        3. compute new mid
-        '''
+
         
