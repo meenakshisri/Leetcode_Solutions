@@ -11,7 +11,7 @@
 class Solution {
 public:
     void reorderList(ListNode* head) {
-                //1. Find midpoint using slow and fast pointers.
+        //1. Find midpoint using slow and fast pointers.
         //2. reverse 2nd half of the list
         //3. Merge [1st half + reversed(2nd half)]
 
