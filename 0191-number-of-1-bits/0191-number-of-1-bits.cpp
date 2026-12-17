@@ -7,10 +7,10 @@ public:
 
         while(n!=0)
         {
-            n = n & (n-1);
+            n = n & (n-1);   //removes rightmost bit from n everytime
             count++;
         }
         return count;
-        
+
     }
 };
