@@ -37,6 +37,6 @@ class Solution {
         {
             curr.next = list2;
         }
-    return dummy.next;
+        return dummy.next;
     }
 }
