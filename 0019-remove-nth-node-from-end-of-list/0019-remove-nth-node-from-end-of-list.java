@@ -29,7 +29,8 @@ class Solution {
         }
 
         //slow is at pos just before node to be deleted
-        slow.next = slow.next.next;
+        
+        slow.next = slow.next.next; //Delete node
 
         return dummy.next;
 
