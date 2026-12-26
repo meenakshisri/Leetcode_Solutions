@@ -15,14 +15,9 @@ public:
         ListNode* dummy = new ListNode(0);
         ListNode* curr = dummy;
 
-        if(list1 == NULL && list2 == NULL)
-        {
-            return NULL;
-        }
-
         while(list1 != NULL && list2 != NULL)
         {
-            if(list1->val < list2->val)
+            if(list1->val<list2->val)
             {
                 curr->next = list1;
                 list1 = list1->next;
@@ -31,6 +26,7 @@ public:
             {
                 curr->next = list2;
                 list2 = list2->next;
+
             }
             curr = curr->next;
         }
@@ -45,6 +41,5 @@ public:
         }
 
         return dummy->next;
-
     }
 };
