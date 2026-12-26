@@ -11,14 +11,12 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        
-        ListNode* prev = NULL;
         ListNode* curr = head;
-        ListNode* tmp;
+        ListNode* prev = NULL;
 
-        while(curr != NULL)
+        while(curr!=NULL)
         {
-            tmp = curr->next;
+            ListNode* tmp = curr->next;
             curr->next = prev;
             prev = curr;
             curr = tmp;
